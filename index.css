@@ -1,0 +1,18 @@
+#main{
+    font-size:larger;
+    background-image: url(https://media-cdn.tripadvisor.com/media/photo-c/1280x250/0f/b5/db/4f/prakasam-barrage.jpg);
+    width: 100vw;
+    height: 225vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    font-display: ;
+}
+#one{
+    color:beige;
+    ;
+}
+#one::first-line{
+    font-size:larger;
+    
+}
